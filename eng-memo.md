@@ -6,7 +6,9 @@ Japan's PM Shinzo Abe Wins LDP Election
 
 Japanese Prime Minister Shinzo Abe was re-elected as the head of the ruling Liberal Democratic Party on Thursday, paving the way for his third term as the nation's leader.
 
-Death Toll from Hokkaido Quake Climbs to 40$$$The death toll from a powerful earthquake and massive landslides in Hokkaido last week rose to 40 on Monday as search operations have ended, with about 2,700 people still staying in shelters.
+Death Toll from Hokkaido Quake Climbs to 40
+
+The death toll from a powerful earthquake and massive landslides in Hokkaido last week rose to 40 on Monday as search operations have ended, with about 2,700 people still staying in shelters.
 
 Japan's Mini-robot to Be Tour Guide in Kyoto
 
